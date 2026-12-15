@@ -1,0 +1,10 @@
+.venv/
+plant-voice-test/**/.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.wav
+*.mp3
+*.m4a
+.DS_Store
