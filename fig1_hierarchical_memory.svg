@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Figure 1. Three-tier hierarchical memory architecture</title>
+  <desc id="desc">A query router retrieves recent Hot turns, compressed Warm states, and indexed Cold knowledge, then supplies selected context to a frozen Qwen3 model. Completed turns are compressed into Warm memory, and data sources populate Cold memory.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#415a4b"/></marker>
+    <style>
+      .title{font:700 26px Arial,sans-serif;fill:#183327}.label{font:700 20px Arial,sans-serif;fill:#183327}.body{font:16px Arial,sans-serif;fill:#294337}.small{font:14px Arial,sans-serif;fill:#42594d}.box{stroke:#50705d;stroke-width:2;rx:16}.arrow{fill:none;stroke:#415a4b;stroke-width:2.5;marker-end:url(#arrow)}.return{fill:none;stroke:#6d5a99;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="680" fill="#fbfdfb"/>
+  <text x="600" y="42" text-anchor="middle" class="title">FIG. 1 — Three-Tier Hierarchical Persistent Memory</text>
+
+  <rect x="40" y="115" width="150" height="78" class="box" fill="#f0f5f1"/>
+  <text x="115" y="148" text-anchor="middle" class="label">User Query</text>
+  <text x="115" y="174" text-anchor="middle" class="small">text + session ID</text>
+
+  <rect x="245" y="100" width="215" height="110" class="box" fill="#e8f1eb"/>
+  <text x="352" y="140" text-anchor="middle" class="label">Query Router</text>
+  <text x="352" y="168" text-anchor="middle" class="small">session keys + metadata</text>
+  <text x="352" y="190" text-anchor="middle" class="small">select relevant records</text>
+
+  <rect x="535" y="85" width="250" height="140" class="box" fill="#edf5ef"/>
+  <text x="660" y="122" text-anchor="middle" class="label">Context Builder</text>
+  <text x="660" y="152" text-anchor="middle" class="body">selected Hot + Warm + Cold</text>
+  <text x="660" y="178" text-anchor="middle" class="small">bounded model prompt</text>
+  <text x="660" y="202" text-anchor="middle" class="small">sources remain external</text>
+
+  <rect x="860" y="100" width="260" height="110" class="box" fill="#f2eef9" stroke="#78689b"/>
+  <text x="990" y="140" text-anchor="middle" class="label">Frozen Qwen3 8B</text>
+  <text x="990" y="169" text-anchor="middle" class="small">Q4_K_M inference model</text>
+  <text x="990" y="191" text-anchor="middle" class="small">no weight updates</text>
+
+  <rect x="1000" y="280" width="150" height="70" class="box" fill="#f0f5f1"/>
+  <text x="1075" y="322" text-anchor="middle" class="label">Response</text>
+
+  <path d="M190 154 H245" class="arrow"/>
+  <path d="M460 154 H535" class="arrow"/>
+  <path d="M785 154 H860" class="arrow"/>
+  <path d="M990 210 V245 H1075 V280" class="arrow"/>
+
+  <rect x="70" y="405" width="310" height="140" class="box" fill="#e7f3ec"/>
+  <text x="225" y="444" text-anchor="middle" class="label">HOT — Working Layer</text>
+  <text x="225" y="476" text-anchor="middle" class="body">recent raw turns</text>
+  <text x="225" y="505" text-anchor="middle" class="small">kept verbatim for immediate context</text>
+
+  <rect x="445" y="405" width="310" height="140" class="box" fill="#eef0fa" stroke="#7377a6"/>
+  <text x="600" y="444" text-anchor="middle" class="label">WARM — Episodic Layer</text>
+  <text x="600" y="476" text-anchor="middle" class="body">compressed key-value states</text>
+  <text x="600" y="505" text-anchor="middle" class="small">topic · condition · action · summaries</text>
+
+  <rect x="820" y="405" width="310" height="140" class="box" fill="#fbf1dc" stroke="#a88743"/>
+  <text x="975" y="444" text-anchor="middle" class="label">COLD — Knowledge Layer</text>
+  <text x="975" y="476" text-anchor="middle" class="body">persistent indexed records</text>
+  <text x="975" y="505" text-anchor="middle" class="small">botanical + environmental metadata</text>
+
+  <path d="M352 210 V335 H225 V405" class="arrow"/>
+  <path d="M352 335 H600 V405" class="arrow"/>
+  <path d="M352 335 H975 V405" class="arrow"/>
+  <path d="M380 475 H535 V225" class="arrow"/>
+  <path d="M600 405 V270 H660 V225" class="arrow"/>
+  <path d="M820 475 H785 V190" class="arrow"/>
+
+  <rect x="65" y="590" width="355" height="58" class="box" fill="#f8faf8"/>
+  <text x="242" y="615" text-anchor="middle" class="small">Completed interaction</text>
+  <text x="242" y="637" text-anchor="middle" class="small">triggers post-turn state compression</text>
+  <path d="M1075 350 V560 H420 V619" class="return"/>
+  <path d="M420 619 H600 V545" class="return"/>
+
+  <rect x="465" y="590" width="670" height="58" class="box" fill="#f8faf8"/>
+  <text x="800" y="615" text-anchor="middle" class="small">Source datasets populate the Cold metadata index</text>
+  <text x="800" y="637" text-anchor="middle" class="small">CSV · SQLite · workbook sources (benchmark harness)</text>
+  <path d="M800 590 V565 H975 V545" class="arrow"/>
+</svg>

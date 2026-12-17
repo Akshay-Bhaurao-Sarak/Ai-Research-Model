@@ -1,0 +1,296 @@
+{
+  "akane": {
+    "author": "Daniel Villafruela",
+    "source": "https://commons.wikimedia.org/wiki/File:Akane-Pomme-20141026.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "ambrosia": {
+    "author": "Fructibus",
+    "source": "https://commons.wikimedia.org/wiki/File:Ambrosia_apples_2017_A2.jpg",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "belle-de-boskoop": {
+    "author": "Sandstein (talk)",
+    "source": "https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop_apple.jpg",
+    "license": "CC BY 3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "braeburn": {
+    "author": "Shane Wilson",
+    "source": "https://commons.wikimedia.org/wiki/File:Braeburn.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "frame": "single-apple"
+  },
+  "cortland": {
+    "author": "Glysiak",
+    "source": "https://commons.wikimedia.org/wiki/File:Cortland_10_2010.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "coxs-orange-pippin": {
+    "author": "Andreas Rother",
+    "source": "https://commons.wikimedia.org/wiki/File:Cox_orange_renette2.JPG",
+    "license": "CC BY-SA 2.5",
+    "url": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  "elstar": {
+    "author": "Takeaway",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_01_Dutch_elstar_apples.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "gala": {
+    "author": "Nerd271",
+    "source": "https://commons.wikimedia.org/wiki/File:Gala_apples_on_cloth.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "golden-delicious": {
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Delicious_apples.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "golden-russet": {
+    "author": "Amanda Almira Newton, USDA",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomological_Watercolor_POM00001882.jpg",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pomological_Watercolor_POM00001882.jpg",
+    "frame": "whole-illustration"
+  },
+  "gravenstein": {
+    "author": "No machine-readable author provided. Poupou l'quourouce assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Gravensteiner.poupou.JPG",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "honeycrisp": {
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycrisp-Apple.jpg",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "jonagold": {
+    "author": "Rasbak",
+    "source": "https://commons.wikimedia.org/wiki/File:Jonagold.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "liberty": {
+    "author": "Shuhrataxmedov",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%AF%D0%B1%D0%BB%D0%BE%D0%BD%D1%8F_%D1%81%D0%BE%D1%80%D1%82%D0%B0_%D0%9B%D0%B8%D0%B1%D0%B5%D1%80%D1%82%D0%B8.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "frame": "whole-pair"
+  },
+  "lodi": {
+    "author": "English: Arnold, Mary Daisy, ca. 1873-1955",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomological_Watercolor_POM00002720.jpg",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Pomological_Watercolor_POM00002720.jpg",
+    "frame": "whole-illustration"
+  },
+  "mcintosh": {
+    "author": "Nerd271",
+    "source": "https://commons.wikimedia.org/wiki/File:McIntoshes_on_cloth_1.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "melrose": {
+    "author": "User:MarkusHagenlocher",
+    "source": "https://commons.wikimedia.org/wiki/File:Melrose-Apfel.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "spartan": {
+    "author": "Glysiak",
+    "source": "https://commons.wikimedia.org/wiki/File:Spartan_apple.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "wealthy": {
+    "author": "Aron Ambrosiani",
+    "source": "https://commons.wikimedia.org/wiki/File:Wealthy_%28apple%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "appleTree": {
+    "author": "User:George Chernilevsky",
+    "source": "https://commons.wikimedia.org/wiki/File:Apples_on_tree_2011_G1_cropped.jpg",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "orchard": {
+    "author": "MikeyMoose",
+    "source": "https://commons.wikimedia.org/wiki/File:Honeycrisp_apple_orchard.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "akaneTree": {
+    "author": "Daniel VILLAFRUELA.",
+    "source": "https://commons.wikimedia.org/wiki/File:Pleiney-Pommier_Primrouge-20141015.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "boskoopTree": {
+    "author": "Ingolf Dahl",
+    "source": "https://commons.wikimedia.org/wiki/File:Belle_de_Boskoop_Flowers.JPG",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "zestar-apple": {
+    "author": "Pete Markham from Loretto, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Jacks_Orchard_-_Zestar_Apples_%286123001930%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "carrot": {
+    "author": "Evan-Amos",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg"
+  },
+  "carrotTree": {
+    "author": "Dwight Sipler from Stow, MA, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrots_are_up_%282634523693%29.jpg",
+    "license": "CC BY 2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "cane": {
+    "author": "ruurmo",
+    "source": "https://commons.wikimedia.org/wiki/File:Cut_sugarcane.jpg",
+    "license": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "caneTree": {
+    "author": "Salil Kumar Mukherjee",
+    "source": "https://commons.wikimedia.org/wiki/File:Sugarcane_canopy.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tea": {
+    "author": "Mandeep Singh",
+    "source": "https://commons.wikimedia.org/wiki/File:Tea_Bud.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "tea-plant": {
+    "author": "AxelBoldt at en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Csinensis.jpg",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Csinensis.jpg"
+  },
+  "potato": {
+    "author": "Scott Bauer, USDA ARS",
+    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Patates.jpg"
+  },
+  "tomato": {
+    "author": "Softeis",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "tomatoTree": {
+    "author": "Goldlocki",
+    "source": "https://commons.wikimedia.org/wiki/File:TomateSanMarzano.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "mango": {
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "guava": {
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Guava_pink_fruit.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "frame": "single-guava"
+  },
+  "lemon": {
+    "author": "Elena Chochkova",
+    "source": "https://commons.wikimedia.org/wiki/File:P1030323.JPG",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "banana": {
+    "author": "TimothyPilgrim",
+    "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sweet-orange": {
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "frame": "single-orange"
+  },
+  "pomegranate": {
+    "author": "Augustus Binu : flickr",
+    "source": "https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_%282019%29.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "feijoa-sellowiana": {
+    "author": "Gabriel Collares",
+    "source": "https://commons.wikimedia.org/wiki/File:Goiaba-serrana%2C_ou_guarobi_%28do_guarani_%27fruto_verde%27%29%2C_Feijoa_sellowiana%2C_em_Bag%C3%A9%2C_RS%2C_Brasil_-_55238473195.jpg",
+    "license": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "apple-tree-full": {
+    "author": "inkknife_2000 (7.5 million views +)",
+    "source": "https://commons.wikimedia.org/wiki/File:Apple_Tree_and_Blossoms%2C_Oak_Glen%2C_CA_4-12-14_%2813879386344%29.jpg",
+    "license": "CC BY-SA 2.0",
+    "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "whole-mango": {
+    "author": "Ivar Leidus",
+    "source": "https://commons.wikimedia.org/wiki/File:Mango_fruit_Nam_Dok_Mai.jpg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "yellow-transparent": {
+    "author": "Helge Klaus Rieder",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_Transparent_%28cropped%29.jpg",
+    "license": "CC0",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "golden-on-tree": {
+    "author": "Einstein02 at German Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Delicious.jpg",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "whole-pomegranate": {
+    "author": "Cimorghe",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_Pomegranate.JPG",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:Black_Pomegranate.JPG"
+  },
+  "orange-tree": {
+    "author": "Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia) Publicada por/Publish by: Luis Miguel Bugallo Sánchez",
+    "source": "https://commons.wikimedia.org/wiki/File:Laranxeira_Naranjo_GFDL.JPG",
+    "license": "CC BY-SA 3.0",
+    "url": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "candied-fruit": {
+    "author": "Frank P Matthews Ltd.",
+    "source": "https://www.treesandshrubsonline.org/articles/malus/malus-cultivars-t-z/#17403",
+    "license": "Source record · reuse terms unverified",
+    "url": "https://www.treesandshrubsonline.org/articles/malus/malus-cultivars-t-z/#17403"
+  },
+  "candied-tree": {
+    "author": "Cornell Plantations · F. R. Newman Arboretum",
+    "source": "https://hdl.handle.net/1813/770",
+    "license": "Source record · reuse terms unverified",
+    "url": "https://hdl.handle.net/1813/770"
+  }
+}

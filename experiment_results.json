@@ -1,0 +1,102 @@
+{
+  "model": "qwen3:8b",
+  "quantization": "Q4_K_M (from Ollama model metadata; not 8-bit)",
+  "hardware": "Apple M4, 16 GB RAM",
+  "context_window_tokens": 4096,
+  "dataset_sources_row_counts": {
+    "crop_guide.csv": 5,
+    "gardener_plant_guide.csv": 3,
+    "plants_bulk_dataset.csv": 600,
+    "plants_enriched_dataset.csv": 600,
+    "ultimate_plant_data.csv": 1805,
+    "plants_bulk_dataset.sqlite3:plants": 600,
+    "Ultimate plant data.xlsx": 1805
+  },
+  "raw_source_rows_total": 5418,
+  "distinct_name_count": 2297,
+  "probe_count_per_arm": 5,
+  "experiment_1": {
+    "mean_qwen_prompt_tokens": 2050,
+    "mean_total_latency_ms": 14621.9,
+    "condition_retention_accuracy_pct": 20.0,
+    "scientific_name_accuracy_pct": 100,
+    "family_accuracy_pct": 20.0,
+    "record_retrieval_recall_at_5_pct": 100,
+    "peak_combined_rss_mb": 5845.0
+  },
+  "experiment_2": {
+    "mean_qwen_prompt_tokens": 2263.2,
+    "mean_total_latency_ms": 1133.8,
+    "condition_retention_accuracy_pct": 100,
+    "scientific_name_accuracy_pct": 100,
+    "family_accuracy_pct": 100,
+    "record_retrieval_recall_at_5_pct": 100,
+    "peak_combined_rss_mb": 7193.2
+  },
+  "experiment_3": {
+    "mean_qwen_prompt_tokens": 2263.2,
+    "mean_total_latency_ms": 1038.1,
+    "condition_retention_accuracy_pct": 100,
+    "scientific_name_accuracy_pct": 100,
+    "family_accuracy_pct": 100,
+    "record_retrieval_recall_at_5_pct": 100,
+    "peak_combined_rss_mb": 7197.7
+  },
+  "token_reduction_e2_pct": -10.4,
+  "token_reduction_e3_pct": -10.4,
+  "experiment_4": {
+    "intervals": {
+      "3": {
+        "mean_qwen_prompt_tokens": 2343.2,
+        "mean_total_latency_ms": 1149.2,
+        "condition_retention_accuracy_pct": 100,
+        "scientific_name_accuracy_pct": 100,
+        "family_accuracy_pct": 100,
+        "record_retrieval_recall_at_5_pct": 100,
+        "peak_combined_rss_mb": 8333.7
+      },
+      "5": {
+        "mean_qwen_prompt_tokens": 2263.2,
+        "mean_total_latency_ms": 1062.6,
+        "condition_retention_accuracy_pct": 100,
+        "scientific_name_accuracy_pct": 100,
+        "family_accuracy_pct": 100,
+        "record_retrieval_recall_at_5_pct": 100,
+        "peak_combined_rss_mb": 8334.3
+      },
+      "10": {
+        "mean_qwen_prompt_tokens": 2263.2,
+        "mean_total_latency_ms": 1110.3,
+        "condition_retention_accuracy_pct": 100,
+        "scientific_name_accuracy_pct": 100,
+        "family_accuracy_pct": 100,
+        "record_retrieval_recall_at_5_pct": 100,
+        "peak_combined_rss_mb": 8314.4
+      }
+    },
+    "selected_interval_turns": 5,
+    "selection_rule": "highest condition retention, then lowest actual Qwen prompt tokens, then lowest total latency"
+  },
+  "limitations": [
+    "Model responses are scored by exact string match on five controlled probes per arm.",
+    "This is a controlled benchmark harness around the live Ollama model; it does not send requests through the web UI server.py endpoint.",
+    "The benchmark Cold index is an in-memory token-to-record index. Experiment 4 varies compression interval; Cold-tier pruning is not varied.",
+    "RSS is sampled combined RSS of this benchmark process and the Ollama llama-server process. The model runner remains resident between arms, so later-arm peaks include accumulated process state and are not isolated per-configuration RAM deltas.",
+    "Source rows include duplicates across CSV, SQLite, and workbook; all are included in flat scans and index construction.",
+    "The installed Qwen3 8B model is Q4_K_M, not an 8-bit quantization.",
+    "The 4,096-token model context is applied to the full flat history; Ollama may shift older text out of context while evaluating the request."
+  ],
+  "optimized_experiment_3_prompt": {
+    "mean_qwen_prompt_tokens": 69.2,
+    "token_reduction_vs_flat_pct": 96.6,
+    "mean_total_latency_ms": 1234.5,
+    "condition_retention_accuracy_pct": 100,
+    "scientific_name_accuracy_pct": 100,
+    "family_accuracy_pct": 100,
+    "top1_record_retrieval_accuracy_pct": 100,
+    "probes": 5,
+    "peak_rss_measured_for_this_prompt_sweep": false,
+    "note": "Smallest tested prompt that retained exact answers on all five probes; measured against the flat baseline in this run."
+  },
+  "status": "Superseded by long_horizon_experiment_results.json (109-turn, 12-probe run)"
+}

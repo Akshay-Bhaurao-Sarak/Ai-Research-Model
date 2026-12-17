@@ -1,0 +1,67 @@
+<% layout("/layout/boilerplate") %>
+
+<% const featured = ['PLANT010','PLANT012','PLANT019'].map(id => plants.find(p => p.sourceId === id && p.image)).filter(Boolean); %>
+<% if(featured.length) { %>
+<section class="hero-carousel" tabindex="0" aria-label="Featured plants">
+  <div aria-live="polite">
+  <% featured.forEach((plant, index) => { %>
+    <a class="hero-scene" href="/listings/<%= plant.slug %>" <%= index ? "hidden" : "" %>>
+      <div>
+        <p class="eyebrow"><span></span> FEATURED PLANT · 0<%= index+1 %> / 0<%= featured.length %></p>
+        <h2><%= plant.name %></h2>
+        <p><%= plant.tagline %></p>
+        <strong>View plant · ₹<%= plant.price %> ↗</strong>
+      </div>
+      <img src="<%= plant.image %>" alt="<%= plant.name %>">
+    </a>
+  <% }) %>
+  </div>
+  <% if(featured.length > 1) { %>
+    <button type="button" class="hero-arrow" aria-label="Previous plant">‹</button>
+    <button type="button" class="hero-arrow" aria-label="Next plant">›</button>
+  <% } %>
+</section>
+<% } %>
+<section class="shop-section section-wrap catalog-page" id="shop">
+  <div class="section-heading">
+    <div>
+      <p class="eyebrow"><span></span> THE GOOD GREEN STUFF</p>
+      <h1>Find your <em>kind</em> of green.</h1>
+    </div>
+  </div>
+  <div class="shop-toolbar">
+    <div class="filter-list" role="group" aria-label="Filter plants by category">
+      <button class="filter-chip is-active" data-filter="all" type="button" aria-pressed="true">All <span><%= String(plants.length).padStart(2, "0") %></span></button>
+      <button class="filter-chip" data-filter="plant" type="button" aria-pressed="false">Plants</button>
+      <button class="filter-chip" data-filter="indoor" type="button" aria-pressed="false">Indoor</button>
+      <button class="filter-chip" data-filter="flowers" type="button" aria-pressed="false">Flowers</button>
+      <button class="filter-chip" data-filter="tree" type="button" aria-pressed="false">Trees</button>
+      <button class="filter-chip" data-filter="edible" type="button" aria-pressed="false">Edible</button>
+    </div>
+    <label class="search-box">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></svg>
+      <span class="visually-hidden">Search plants</span>
+      <input id="plant-search" type="search" placeholder="Find your plant">
+    </label>
+  </div>
+
+  <div class="catalog-grid" id="product-grid">
+    <% for (const plant of plants) { %>
+      <article class="catalog-card" data-category="<%= [plant.category.toLowerCase(), ...plant.categories].join(' ') %>" data-edible="<%= plant.edible %>" data-name="<%= plant.name %>">
+        <a class="catalog-photo" href="/listings/<%= plant.slug %>" aria-label="View <%= plant.name %>">
+          <%- include("_photo", {plant}) %>
+        </a>
+        <div class="catalog-card-body">
+          <div class="catalog-title-row">
+            <h2><a href="/listings/<%= plant.slug %>"><%= plant.name %></a></h2>
+            <strong>₹<%= plant.price.toLocaleString("en-IN") %></strong>
+          </div>
+          <p><%= plant.tagline %></p>
+          <%- include("_facts", {plant}) %>
+          <%- include("_buy", {plant}) %>
+        </div>
+      </article>
+    <% } %>
+  </div>
+  <p class="empty-state" id="empty-state" hidden>No plants match these filters. <a id="library-link" href="/ai-model-search">Search the plant library ↗</a></p>
+</section>

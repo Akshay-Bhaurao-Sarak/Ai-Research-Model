@@ -1,0 +1,281 @@
+{
+  "akane": {
+    "group": 4,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice"
+    ],
+    "origin": "Japan"
+  },
+  "ambrosia": {
+    "group": 4,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "Canada"
+  },
+  "belle-de-boskoop": {
+    "group": 2,
+    "fertility": "Not self-fertile",
+    "triploid": true,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Dual purpose"
+    ],
+    "origin": "Netherlands"
+  },
+  "braeburn": {
+    "group": 4,
+    "fertility": "Self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "New Zealand"
+  },
+  "chehalis": {
+    "group": 3,
+    "fertility": "Self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice",
+      "Drying"
+    ],
+    "origin": "United States"
+  },
+  "cortland": {
+    "group": 3,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary"
+    ],
+    "origin": "United States"
+  },
+  "coxs-orange-pippin": {
+    "group": 3,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice"
+    ],
+    "origin": "United Kingdom"
+  },
+  "elstar": {
+    "group": 3,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "Netherlands"
+  },
+  "gala": {
+    "group": 4,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Juice"
+    ],
+    "origin": "New Zealand"
+  },
+  "golden-delicious": {
+    "group": 4,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary"
+    ],
+    "origin": "United States"
+  },
+  "golden-russet": {
+    "group": 2,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice",
+      "Hard cider"
+    ],
+    "origin": "United States"
+  },
+  "granny-smith": {
+    "group": 3,
+    "fertility": "Self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary"
+    ],
+    "origin": "Australia"
+  },
+  "gravenstein": {
+    "group": 1,
+    "fertility": "Not self-fertile",
+    "triploid": true,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Traditional cooker",
+      "Dual purpose"
+    ],
+    "origin": "Denmark"
+  },
+  "honeycrisp": {
+    "group": 4,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "United States"
+  },
+  "jonagold": {
+    "group": 4,
+    "fertility": "Not self-fertile",
+    "triploid": true,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice",
+      "Hard cider"
+    ],
+    "origin": "United States"
+  },
+  "jonathan": {
+    "group": 3,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary"
+    ],
+    "origin": "United States"
+  },
+  "liberty": {
+    "group": 2,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Juice"
+    ],
+    "origin": "United States"
+  },
+  "lodi": {
+    "group": 2,
+    "fertility": "Not self-fertile",
+    "triploid": true,
+    "uses": [
+      "Culinary",
+      "Juice"
+    ],
+    "origin": "United States"
+  },
+  "mcintosh": {
+    "group": 2,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Juice"
+    ],
+    "origin": "Canada"
+  },
+  "melrose": {
+    "group": 3,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "United States"
+  },
+  "red-delicious": {
+    "group": 4,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "United States"
+  },
+  "spartan": {
+    "group": 3,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Juice"
+    ],
+    "origin": "Canada"
+  },
+  "wealthy": {
+    "group": 3,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "United States"
+  },
+  "yellow-transparent": {
+    "group": 2,
+    "fertility": "Partially self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh",
+      "Culinary",
+      "Traditional cooker",
+      "Dual purpose"
+    ],
+    "origin": "Russia"
+  },
+  "zestar": {
+    "group": 1,
+    "fertility": "Not self-fertile",
+    "triploid": false,
+    "uses": [
+      "Eating fresh"
+    ],
+    "origin": "United States"
+  },
+  "scarlet-pippin": {
+    "origin": "Canada"
+  },
+  "candied-apple-flowering-crab": {
+    "origin": "Perry, Ohio, United States",
+    "reference": "https://patents.google.com/patent/USPP4038P/en"
+  },
+  "dolgo": {
+    "origin": "Russian seed stock, introduced in South Dakota, United States",
+    "reference": "https://apple.io/varieties/dolgo/"
+  },
+  "norland": {
+    "origin": "Morden, Manitoba, Canada",
+    "reference": "https://research-groups.usask.ca/fruit/documents/apples/Norland.pdf"
+  },
+  "pink-lady": {
+    "origin": "Western Australia, Australia (Cripps Pink)",
+    "reference": "https://www.dpird.nsw.gov.au/agriculture/horticulture/pomes/apples/varieties/cripps-pink"
+  },
+  "summerland": {
+    "origin": "Summerland, British Columbia, Canada",
+    "reference": "https://apple.io/varieties/summerland/"
+  }
+}

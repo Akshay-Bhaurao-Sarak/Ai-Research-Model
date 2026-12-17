@@ -1,0 +1,7 @@
+<% if (plant.image) { %>
+  <img data-plant-photo src="<%= plant.image %>" alt="<%= plant.name %>" loading="lazy">
+<% } %>
+<span class="plant-placeholder" <%= plant.image ? "hidden" : "" %>>
+  <img src="/image/hirvagaar-logo.png" alt="">
+  <small>Photo coming soon</small>
+</span>

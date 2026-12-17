@@ -1,0 +1,42 @@
+<% layout("/layout/boilerplate") %>
+<section class="home-hero" aria-labelledby="home-title">
+  <div class="home-hero-inner">
+    <div class="home-hero-copy">
+      <p class="eyebrow"><span></span> YOUR HOME, A LITTLE MORE ALIVE</p>
+      <h1 id="home-title">A little more<br><em>green,</em> every day.</h1>
+      <p>Find a plant for your windowsill, balcony, or favourite sunny corner.</p>
+      <a class="button" href="/listings">Shop all plants <span aria-hidden="true">↗</span></a>
+    </div>
+    <img class="home-art-main" src="/image/home-hero.png" alt="Hirvagaar’s smiling plant pot surrounded by lush leaves and a glowing butterfly">
+  </div>
+</section>
+<section class="home-categories" aria-labelledby="category-title">
+  <p class="eyebrow"><span></span> FIND YOUR FAVOURITE</p>
+  <h2 id="category-title">A good place to start.</h2>
+  <div class="home-category-grid">
+    <% for (const [name, image, filter] of [
+      ['Indoor plants','monstera','indoor'], ['Flowers','rose','flowers'],
+      ['Edible plants','mint','edible'], ['Trees','Mango','tree']
+    ]) { %>
+      <a class="home-category" href="/listings?category=<%= filter %>#shop">
+        <img src="/images/<%= image %>.jpeg" alt="" loading="lazy">
+        <span><%= name %> <b aria-hidden="true">↗</b></span>
+      </a>
+    <% } %>
+  </div>
+</section>
+<section class="home-story" id="our-way" aria-labelledby="story-title">
+  <img src="/image/hero-plant.jpg" loading="lazy" alt="A patterned houseplant in a green pot on a wooden stool">
+  <div>
+    <p class="eyebrow"><span></span> HIRVAGAAR PLANT LIBRARY</p>
+    <h2 id="story-title">Get to know<br>your plant.</h2>
+    <p>Know it as neem, नीम, or <i>Azadirachta indica</i>? Search by name or family to find plant notes and matching plants in the shop.</p>
+    <a class="button button-dark" href="/ai-model-search">Explore AI Plant Search <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<section class="home-endcap">
+  <p class="eyebrow">A LITTLE MORE ABOUT US</p>
+  <h2>Good plants make a<br>house feel like <em>home.</em></h2>
+  <a href="/about">Our story ↗</a>
+  <span aria-hidden="true">✳</span>
+</section>

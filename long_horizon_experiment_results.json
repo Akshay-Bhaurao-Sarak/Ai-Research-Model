@@ -1,0 +1,139 @@
+{
+  "model": "qwen3:8b",
+  "quantization": "Q4_K_M per local Ollama model metadata; 8B parameters, not 8-bit quantization",
+  "hardware": "Apple M4, 16 GB unified memory",
+  "context_window_tokens": 4096,
+  "turns": 109,
+  "multi_hop_probes_per_arm": 12,
+  "hot_window_turns": 6,
+  "dataset_sources_row_counts": {
+    "crop_guide.csv": 5,
+    "gardener_plant_guide.csv": 3,
+    "plants_bulk_dataset.csv": 600,
+    "plants_enriched_dataset.csv": 600,
+    "ultimate_plant_data.csv": 1805,
+    "plants_bulk_dataset.sqlite3:plants": 600,
+    "Ultimate plant data.xlsx": 1805
+  },
+  "source_rows_total": 5418,
+  "unique_nonempty_name_strings": 2297,
+  "baseline_rss_before_arms_mb": {
+    "python_pipeline": 72.3,
+    "ollama_runner": 5270.1
+  },
+  "measurement_notes": [
+    "Every probe asks about two distant events and the second event's botanical record; four episodic fields plus scientific name and family are scored exactly.",
+    "All CSV, SQLite, and workbook rows are used in scan and index construction; source duplicates are retained.",
+    "Timed arms start after one Qwen warm-up. Python pipeline and Ollama runner RSS are reported separately; the model weights remain resident between arms.",
+    "E3 uses an in-memory token-to-record Cold index; E2 performs full-corpus scan. E4 varies compression interval, not destructive Cold pruning."
+  ],
+  "experiments": {
+    "experiment_1": {
+      "mean_qwen_input_tokens_per_query": 2050,
+      "mean_end_to_end_latency_ms": 3210.1,
+      "mean_qwen_prompt_eval_ms": 377.7,
+      "mean_qwen_decode_ms": 2642.6,
+      "episodic_fact_retention_accuracy_pct": 8.3,
+      "botanical_record_recall_at_5_pct": 100,
+      "scientific_name_accuracy_pct": 0,
+      "family_accuracy_pct": 0,
+      "all_six_fields_exact_pct": 0,
+      "python_pipeline_peak_rss_mb": 73.7,
+      "ollama_runner_peak_rss_mb": 6673.2,
+      "combined_peak_rss_mb": 6746.9,
+      "probe_count": 12,
+      "mean_qwen_total_latency_ms": 3115.7
+    },
+    "experiment_2": {
+      "mean_qwen_input_tokens_per_query": 235.7,
+      "mean_end_to_end_latency_ms": 2018.1,
+      "mean_qwen_prompt_eval_ms": 197.1,
+      "mean_qwen_decode_ms": 1717.3,
+      "episodic_fact_retention_accuracy_pct": 97.9,
+      "botanical_record_recall_at_5_pct": 100,
+      "scientific_name_accuracy_pct": 100,
+      "family_accuracy_pct": 100,
+      "all_six_fields_exact_pct": 91.7,
+      "python_pipeline_peak_rss_mb": 63.3,
+      "ollama_runner_peak_rss_mb": 7126.0,
+      "combined_peak_rss_mb": 7189.3,
+      "probe_count": 12,
+      "token_reduction_vs_flat_pct": 88.5,
+      "mean_qwen_total_latency_ms": 1933.9
+    },
+    "experiment_3": {
+      "mean_qwen_input_tokens_per_query": 235.7,
+      "mean_end_to_end_latency_ms": 1805.4,
+      "mean_qwen_prompt_eval_ms": 54.0,
+      "mean_qwen_decode_ms": 1733.4,
+      "episodic_fact_retention_accuracy_pct": 97.9,
+      "botanical_record_recall_at_5_pct": 100,
+      "scientific_name_accuracy_pct": 100,
+      "family_accuracy_pct": 100,
+      "all_six_fields_exact_pct": 91.7,
+      "python_pipeline_peak_rss_mb": 67.3,
+      "ollama_runner_peak_rss_mb": 7126.0,
+      "combined_peak_rss_mb": 7193.4,
+      "probe_count": 12,
+      "token_reduction_vs_flat_pct": 88.5,
+      "mean_qwen_total_latency_ms": 1796.7
+    },
+    "experiment_4": {
+      "intervals": {
+        "3": {
+          "mean_qwen_input_tokens_per_query": 235.7,
+          "mean_end_to_end_latency_ms": 1799.0,
+          "mean_qwen_prompt_eval_ms": 54.3,
+          "mean_qwen_decode_ms": 1727.5,
+          "episodic_fact_retention_accuracy_pct": 97.9,
+          "botanical_record_recall_at_5_pct": 100,
+          "scientific_name_accuracy_pct": 100,
+          "family_accuracy_pct": 100,
+          "all_six_fields_exact_pct": 91.7,
+          "python_pipeline_peak_rss_mb": 63.2,
+          "ollama_runner_peak_rss_mb": 5912.0,
+          "combined_peak_rss_mb": 5975.2,
+          "probe_count": 12,
+          "token_reduction_vs_flat_pct": 88.5,
+          "mean_qwen_total_latency_ms": 1793.3
+        },
+        "5": {
+          "mean_qwen_input_tokens_per_query": 242.7,
+          "mean_end_to_end_latency_ms": 1842.1,
+          "mean_qwen_prompt_eval_ms": 55.9,
+          "mean_qwen_decode_ms": 1768.8,
+          "episodic_fact_retention_accuracy_pct": 97.9,
+          "botanical_record_recall_at_5_pct": 100,
+          "scientific_name_accuracy_pct": 100,
+          "family_accuracy_pct": 100,
+          "all_six_fields_exact_pct": 91.7,
+          "python_pipeline_peak_rss_mb": 63.2,
+          "ollama_runner_peak_rss_mb": 5962.0,
+          "combined_peak_rss_mb": 6025.3,
+          "probe_count": 12,
+          "token_reduction_vs_flat_pct": 88.2,
+          "mean_qwen_total_latency_ms": 1831.5
+        },
+        "10": {
+          "mean_qwen_input_tokens_per_query": 250.4,
+          "mean_end_to_end_latency_ms": 2074.7,
+          "mean_qwen_prompt_eval_ms": 214.7,
+          "mean_qwen_decode_ms": 1846.5,
+          "episodic_fact_retention_accuracy_pct": 97.9,
+          "botanical_record_recall_at_5_pct": 100,
+          "scientific_name_accuracy_pct": 100,
+          "family_accuracy_pct": 100,
+          "all_six_fields_exact_pct": 91.7,
+          "python_pipeline_peak_rss_mb": 63.2,
+          "ollama_runner_peak_rss_mb": 6012.5,
+          "combined_peak_rss_mb": 6075.7,
+          "probe_count": 12,
+          "token_reduction_vs_flat_pct": 87.8,
+          "mean_qwen_total_latency_ms": 2068.2
+        }
+      },
+      "selected_interval_turns": 3
+    }
+  },
+  "status": "Authoritative corrected long-horizon run; supersedes earlier five-probe pilot"
+}

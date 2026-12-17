@@ -1,0 +1,24 @@
+<% layout("/layout/boilerplate") %>
+<section class="plant-detail section-wrap">
+  <a class="text-link detail-back" href="/listings#shop">← Back to the collection</a>
+  <div class="detail-grid">
+    <div class="detail-image image-<%= plant.background %>">
+      <%- include("_photo", {plant}) %>
+    </div>
+    <div class="detail-copy">
+      <p class="eyebrow"><span></span> <%= plant.badge %></p>
+      <h1><%= plant.name %></h1>
+      <p class="detail-tagline"><%= plant.tagline %></p>
+      <p class="detail-price">₹<%= plant.price.toLocaleString("en-IN") %></p>
+      <p class="detail-description"><%= plant.description %></p>
+      <%- include("_facts") %>
+      <p><a class="text-link" href="/ai-model-search?q=<%= encodeURIComponent(plant.name.replace(/ (plant|tree)$/i,'')) %>">Ask AI about this plant ↗</a></p>
+      <%- include("_buy") %>
+      <% if (canManage) { %>
+        <form action="/listings/<%= plant.slug %>?_method=DELETE" method="POST" onsubmit="return confirm('Remove this plant from the catalog?')">
+          <button class="delete-link" type="submit">Remove plant</button>
+        </form>
+      <% } %>
+    </div>
+  </div>
+</section>

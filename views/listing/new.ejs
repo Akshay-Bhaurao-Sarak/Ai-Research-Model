@@ -1,0 +1,7 @@
+<% layout("/layout/boilerplate") %>
+<section class="catalog-editor section-wrap">
+  <p class="eyebrow"><span></span> PLANT COLLECTION</p>
+  <h1>Add a new <em>plant.</em></h1>
+  <p class="editor-intro">Give your next leafy friend a place in the Hirvagaar collection.</p>
+  <%- include("_form", { listing, error, action: "/listings", isEdit: false }) %>
+</section>

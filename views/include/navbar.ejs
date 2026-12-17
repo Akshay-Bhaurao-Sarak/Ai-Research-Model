@@ -1,0 +1,20 @@
+<header class="site-header">
+  <a class="navbar-logo" href="/home">
+    <img src="/image/hirvagaar-wildlife.png" alt="Hirvagaar wildlife logo" width="190" height="107">
+  </a>
+  <% if(member) { %><%- include("location") %><% } %>
+  <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Toggle navigation">☰</button>
+  <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+    <% for (const [url, label] of [
+      ['/home','Home'], ['/listings','All plants'], ['/listings/new','Add a plant'],
+      ['/ai-model-search','AI Plant Search']
+    ]) { if (url === '/listings/new' && !canManage) continue; const current = url === currentPath || (url === '/listings' && currentPath.startsWith('/plants/')); %>
+      <a href="<%= url %>" class="nav-link <%= current ? 'is-current' : '' %>" <% if(current) { %>aria-current="page"<% } %>><%= label %></a>
+    <% } %>
+  </nav>
+  <%- include("accountMenu") %>
+  <a class="cart-button" href="/cart" aria-label="Shopping bag" id="cart-button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+    <span>Bag</span><span class="cart-count" id="cart-count">0</span>
+  </a>
+</header>

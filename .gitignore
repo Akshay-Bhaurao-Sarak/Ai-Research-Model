@@ -1,10 +1,8 @@
-.venv/
-plant-voice-test/**/.venv/
-__pycache__/
-*.py[cod]
+node_modules/
 .env
-.env.*
-*.wav
-*.mp3
-*.m4a
 .DS_Store
+
+.venv/
+__pycache__/
+*.sqlite3*
+plants_*dataset.csv

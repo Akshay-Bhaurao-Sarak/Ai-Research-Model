@@ -1,0 +1,6 @@
+<div class="catalog-facts">
+  <% if (plant.watering) { %><p><span>Water</span><%= plant.watering %></p><% } %>
+  <% if (plant.edible != null) { %><p><span>Edible</span><%= plant.edible ? "Yes" : "No" %></p><% } %>
+  <% if (plant.potSuitability) { %><p><span>Pot</span><%= plant.potSuitability %></p><% } %>
+  <% if (plant.careNote !== plant.watering) { %><p><span>Care</span><%= plant.careNote %></p><% } %>
+</div>

@@ -1,0 +1,33 @@
+{
+  "name": "hirvagaar",
+  "version": "1.0.0",
+  "description": "A thoughtfully curated online plant shop.",
+  "main": "app.js",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "plants:fetch": "python3 bulk_plants.py",
+    "plants:enrich": "python3 enrich_plants.py",
+    "start": "node --env-file-if-exists=.env app.js",
+    "dev": "node --watch --env-file-if-exists=.env app.js",
+    "seed": "node --env-file-if-exists=.env init/index.js"
+  },
+  "keywords": [
+    "plants",
+    "storefront",
+    "hirvagaar"
+  ],
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.9"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.1.0",
+    "leaflet": "^1.9.4",
+    "method-override": "^3.0.0",
+    "mongoose": "^8.19.1",
+    "qrcodejs": "^1.0.0"
+  }
+}

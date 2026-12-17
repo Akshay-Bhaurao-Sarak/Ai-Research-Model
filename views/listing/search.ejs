@@ -1,0 +1,17 @@
+<% layout("/layout/boilerplate") %>
+<section class="finder">
+  <h1 class="visually-hidden">AI Plant Search</h1>
+  <div class="search-back-row">
+    <button class="search-back" type="button" aria-label="Go to previous page" title="Go to previous page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7"/></svg>
+    </button>
+  </div>
+  <form role="search" action="/ai-model-search" class="plant-query">
+    <svg class="query-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.25"/><path d="m16 16 5 5"/></svg>
+    <input type="search" name="q" maxlength="100" value="<%= query %>" aria-label="Plant name or question" placeholder="Ask about a plant" enterkeyhint="search" required>
+    <button type="submit" class="query-submit" aria-label="Search" title="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg>
+    </button>
+  </form>
+  <div id="search-results" aria-live="polite"></div>
+</section>

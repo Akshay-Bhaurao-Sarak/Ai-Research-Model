@@ -1,0 +1,67 @@
+<div class="result-actions">
+  <a href="/ai-model-search" data-clear>Clear search</a>
+</div>
+<% if (!records.length) { %>
+  <p>No plants found. Try a different name or <a href="/listings">browse the shop</a>.</p>
+<% } %>
+<% for (const plant of records) {
+  const item = plant.product;
+  const { photos = [], facts: guide = {}, sources = {}, note } = plant.profile || {};
+  const name = plant.common_name || plant.scientific_name;
+  const facts = {
+    ...guide,
+    Watering: guide["Weekly water"] ? null : guide.Watering || plant.watering || item?.watering,
+    Sunlight: guide.Sunlight || plant.sunlight, Soil: guide.Soil || plant.soil, 'Pot suitability': item?.potSuitability,
+    Pruning: plant.pruning_months, 'Hardiness zone': plant.hardiness_zone,
+    Tradition: plant.indian_cultural_belief
+  };
+%>
+  <article class="plant-result">
+    <div>
+      <h2><%= name %></h2>
+      <% if(plant.scientific_name && plant.scientific_name !== name) { %><p><em><%= plant.scientific_name %></em></p><% } %>
+      <% if(plant.family) { %><small><%= plant.family %></small><% } %>
+      <% if(plant.indian_name) { %><p><%= plant.indian_name %></p><% } %>
+      <% if (photos.length) { %>
+        <div class="crop-photos">
+          <% for (const photo of photos) { %>
+            <figure class="<%= photo.frame ? "specimen " + photo.frame : "" %>">
+              <img src="<%= photo.src %>" alt="<%= name %> · <%= photo.label %>" loading="lazy">
+            </figure>
+          <% } %>
+        </div>
+      <% } %>
+      <% if(item) { %><a class="shop-result" href="/listings/<%= item.slug %>">Shop <%= item.name %> · ₹<%= item.price %> ↗</a><% } %>
+    </div>
+    <div class="plant-notes">
+      <% if(item?.description) { %><p><%= item.description %></p><% } %>
+      <% if (!Object.values(facts).some(Boolean) && !item?.description) { %>
+        <p>Only identification details are available. Growing conditions and uses for this plant haven’t been verified yet.</p>
+      <% } %>
+      <dl>
+        <% for (const [label, value] of Object.entries(facts)) { if(value) { %>
+          <% if (label === "Weekly water" && note) { %><dt class="care-scope"><%= note %></dt><% } %>
+          <dt><%= label %></dt><dd><%= value %></dd>
+        <% }} %>
+      </dl>
+      <% if(item?.careNote && item.careNote !== facts.Watering && item.careNote !== item.watering) { %><p><%= item.careNote %></p><% } %>
+      <% if (Object.keys(sources).length || photos.some(p => p.source)) { %>
+        <details><summary>Sources and image credits</summary>
+          <% for (const [title, url] of Object.entries(sources)) { %>
+            <p><a href="<%= url %>"><%= title %></a></p>
+          <% } %>
+          <% for (const photo of photos) { if (photo.source) { %>
+            <p><a href="<%= photo.source %>"><%= photo.label %></a> · <%= photo.author %><%= photo.frame ? " (detail)" : "" %> · <a href="<%= photo.url %>"><%= photo.license %></a></p>
+          <% }} %>
+        </details>
+      <% } %>
+    </div>
+  </article>
+<% } %>
+<% if(total > 12 || page > 1) { %>
+  <nav aria-label="Search pages">
+    <% if(page>1) { %><a href="?q=<%= encodeURIComponent(query) %>&page=<%= page-1 %>">← Previous</a><% } %>
+    <% if(page*12-12 < total) { %>Page <%= page %> of <%= Math.ceil(total/12) %><% } %>
+    <% if(page*12<total) { %><a href="?q=<%= encodeURIComponent(query) %>&page=<%= page+1 %>">Next →</a><% } %>
+  </nav>
+<% } %>

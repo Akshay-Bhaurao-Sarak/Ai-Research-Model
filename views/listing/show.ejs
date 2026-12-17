@@ -1,0 +1,27 @@
+<% layout("/layout/boilerplate") %>
+<section class="plant-detail section-wrap">
+  <a class="text-link detail-back" href="/listings#shop"><span aria-hidden="true">←</span> Back to all plants</a>
+  <div class="detail-grid">
+    <div class="detail-image image-<%= plant.background %>">
+      <img src="<%= plant.image %>" alt="<%= plant.name %>">
+    </div>
+    <div class="detail-copy">
+      <p class="eyebrow"><span></span> <%= plant.badge %></p>
+      <h1><%= plant.name %></h1>
+      <p class="detail-tagline"><%= plant.tagline %></p>
+      <p class="detail-price">₹<%= plant.price %></p>
+      <p class="detail-description"><%= plant.description %></p>
+      <button class="button button-dark detail-add quick-add" type="button" data-product="<%= plant.name %>" data-price="<%= plant.price %>">Add to bag <span aria-hidden="true">+</span></button>
+      <div class="detail-care">
+        <span aria-hidden="true">✳</span>
+        <div><strong>A little plant note</strong><p><%= plant.careNote %></p></div>
+      </div>
+      <div class="detail-management">
+        <a class="text-link" href="/listings/<%= plant.slug %>/edit">Edit plant details <span aria-hidden="true">↗</span></a>
+        <form action="/listings/<%= plant.slug %>?_method=DELETE" method="POST" onsubmit="return confirm('Remove this plant from the catalog?')">
+          <button class="delete-link" type="submit">Remove plant</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>

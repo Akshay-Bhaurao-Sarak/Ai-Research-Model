@@ -1,0 +1,76 @@
+{
+  "model": "qwen3:8b",
+  "quantization": "Q4_K_M (installed local build)",
+  "source_rows": 5418,
+  "baseline_mean_qwen_prompt_tokens": 2050,
+  "baseline_accuracy": {
+    "condition_retention_pct": 20,
+    "scientific_name_pct": 100,
+    "family_pct": 20
+  },
+  "variants": {
+    "lean_question": {
+      "mean_prompt_tokens": 69.2,
+      "token_reduction_vs_flat_pct": 96.6,
+      "mean_total_latency_ms": 1234.5,
+      "condition_retention_accuracy_pct": 100,
+      "scientific_name_accuracy_pct": 100,
+      "family_accuracy_pct": 100,
+      "top1_retrieval_accuracy_pct": 100,
+      "probes": [
+        {
+          "event": "EVT-0001",
+          "prompt_tokens": 66,
+          "latency_ms": 1131.984416,
+          "condition_exact": true,
+          "scientific_exact": true,
+          "family_exact": true,
+          "retriever_top1_exact": true,
+          "answer": "COND-U2XCH|Abies alba|Pinaceae"
+        },
+        {
+          "event": "EVT-0013",
+          "prompt_tokens": 67,
+          "latency_ms": 1184.547542,
+          "condition_exact": true,
+          "scientific_exact": true,
+          "family_exact": true,
+          "retriever_top1_exact": true,
+          "answer": "COND-QIV67|Carpinus japonica|Betulaceae"
+        },
+        {
+          "event": "EVT-0050",
+          "prompt_tokens": 73,
+          "latency_ms": 1387.91575,
+          "condition_exact": true,
+          "scientific_exact": true,
+          "family_exact": true,
+          "retriever_top1_exact": true,
+          "answer": "COND-9H8SS|Fraxinus nigra 'Fallgold'|Oleaceae"
+        },
+        {
+          "event": "EVT-0080",
+          "prompt_tokens": 68,
+          "latency_ms": 1186.101125,
+          "condition_exact": true,
+          "scientific_exact": true,
+          "family_exact": true,
+          "retriever_top1_exact": true,
+          "answer": "COND-GXQSF|Abutilon hybridum|Malvaceae"
+        },
+        {
+          "event": "EVT-0100",
+          "prompt_tokens": 72,
+          "latency_ms": 1281.879833,
+          "condition_exact": true,
+          "scientific_exact": true,
+          "family_exact": true,
+          "retriever_top1_exact": true,
+          "answer": "COND-I8KM9|Agastache rupestris|Lamiaceae"
+        }
+      ]
+    }
+  },
+  "selection_rule": "keep only a prompt variant with 100% exact condition, scientific-name, family, and top-1 record accuracy; among passing variants choose the fewest prompt tokens",
+  "selected_variant": "lean_question"
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FFF9ED">
+    <meta name="description" content="Thoughtfully chosen greenery for every corner of your home. Find your next favourite plant at Hirvagaar.">
+    <link rel="icon" href="/favicon-hd.ico" sizes="any">
+    <title><%= typeof title !== "undefined" ? `${title} | Hirvagaar` : "Hirvagaar — A little more green, every day" %></title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/leaflet/leaflet.css">
+    <link rel="stylesheet" href="/css/account.css">
+    <link rel="stylesheet" href="/css/checkout.css">
+    <% if (currentPath === "/inventor") { %><link rel="stylesheet" href="/css/inventor.css"><% } %>
+    <link rel="stylesheet" href="/css/store.css">
+    <script src="/leaflet/leaflet.js" defer></script>
+    <script src="/js/location.js" defer data-key="<%= mapsBrowserKey %>" data-map-id="<%= mapsMapId %>"></script>
+    <script src="/js/account.js" defer></script>
+    <script src="/js/storefront.js" defer></script>
+    <% const isSearch = currentPath === "/ai-model-search"; %>
+  <% if (isSearch) { %><script src="/js/search.js" defer></script><% } %>
+  </head>
+  <body class="<%= isSearch ? (query ? 'search-active' : 'search-landing') : '' %>">
+    <%- include("../include/navbar.ejs") %>
+    <main><%- body %></main>
+    <%- include("../include/footer.ejs") %>
+  </body>
+</html>

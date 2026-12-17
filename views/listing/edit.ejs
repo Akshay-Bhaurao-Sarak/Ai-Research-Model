@@ -1,0 +1,7 @@
+<% layout("/layout/boilerplate") %>
+<section class="catalog-editor section-wrap">
+  <p class="eyebrow"><span></span> PLANT COLLECTION</p>
+  <h1>Edit <em><%= listing.name %>.</em></h1>
+  <p class="editor-intro">Update this plant's details in the Hirvagaar collection.</p>
+  <%- include("_form", { listing, error, action: `/listings/${listing.slug}?_method=PUT`, isEdit: true }) %>
+</section>
